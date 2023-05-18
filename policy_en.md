@@ -1,8 +1,6 @@
 # HSR Pizza Helper User Agreement
 
-> **Attention**: The following content is an English reference translation of the user agreement of HSR Pizza Helper. If there is any inconsistency between the English translation and the original Chinese meaning, the original Chinese version shall prevail.
->
-> **注意**：簡体字中国語や英語が読めない場合、他のツールを使用することができます。この協議は中国語の原意だけが有効です。あなたの同意は下記の内容を理解していることを意味します。
+> **Attention**: The following content is an English reference translation of the user agreement of HSR Pizza Helper. If there is any inconsistency between the English translation and the original Chinese meaning, the [original Chinese version](https://hsr.ophelper.top/static/policy) shall prevail.
 
 ## Important Notice
 
