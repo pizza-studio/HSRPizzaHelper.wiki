@@ -1,4 +1,4 @@
-# HSR Pizza Helper FAQ
+# Pizza Helper for HSR FAQ
 
 [TOC]
 
@@ -20,7 +20,7 @@ HSR Pizza Helper will be permanently free, and you can donate us in the Settings
 
 Yes, it will be updated every 30 minutes defaultly, and you can edit it in App's "Setting" - "Widget Setting". But the update frequency is controlled by iOS system. We will refresh all Widgets as you open the app.
 
-### Does HSR Pizza Helper provides an Android App?
+### Does Pizza Helper for HSR provides an Android App?
 
 No, you can find many other well-developed Apps by other developers on Android.
 

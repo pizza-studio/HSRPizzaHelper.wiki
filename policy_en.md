@@ -1,10 +1,10 @@
-# HSR Pizza Helper User Agreement
+# Pizza Helper for HSR User Agreement
 
-> **Attention**: The following content is an English reference translation of the user agreement of HSR Pizza Helper. If there is any inconsistency between the English translation and the original Chinese meaning, the [original Chinese version](https://hsr.ophelper.top/static/policy) shall prevail.
+> **Attention**: The following content is an English reference translation of the user agreement of Pizza Helper for HSR. If there is any inconsistency between the English translation and the original Chinese meaning, the [original Chinese version](https://hsr.ophelper.top/static/policy) shall prevail.
 
 ## Important Notice
 
-Users are specially reminded to carefully read and fully understand this "HSR Pizza Helper User Agreement", and users should carefully read and fully understand the terms of this "Agreement", including the disclaimer and Terms of Restriction of Rights for Users. Please read carefully and choose to accept or not to accept this "Agreement" (minors should be accompanied by legal guardians to read). Unless you accept all the terms of this Agreement, you have no right to use the relevant services covered by this Agreement. Your use and other behaviors will be regarded as acceptance of this Agreement, and you agree to be bound by the terms of this Agreement.
+Users are specially reminded to carefully read and fully understand this "Pizza Helper for HSR User Agreement", and users should carefully read and fully understand the terms of this "Agreement", including the disclaimer and Terms of Restriction of Rights for Users. Please read carefully and choose to accept or not to accept this "Agreement" (minors should be accompanied by legal guardians to read). Unless you accept all the terms of this Agreement, you have no right to use the relevant services covered by this Agreement. Your use and other behaviors will be regarded as acceptance of this Agreement, and you agree to be bound by the terms of this Agreement.
 
 This "Agreement" is an agreement between you (hereinafter referred to as "user") and myself (the developer) regarding the user's use of this application service. This "Agreement" describes the rights and obligations between me and the user regarding the services of this application. "User" means the person or organization who downloads, uses, or browses the Service.
     
